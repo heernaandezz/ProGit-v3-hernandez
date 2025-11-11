@@ -25,6 +25,7 @@ GEM
   specs:
     Ascii85 (1.0.3)
     activesupport (7.0.4.1)
+    dependabot/bundler/activesupport-7.0.4.1
       concurrent-ruby (~> 1.0, >= 1.0.2)
       i18n (>= 1.6, < 2)
       minitest (>= 5.1)
@@ -56,6 +57,7 @@ GEM
     faraday (0.14.0)
       multipart-post (>= 1.2, < 3)
     faraday-http-cache (2.4.1)
+   dependabot/bundler/activesupport-7.0.4.1
       faraday (>= 0.8)
     gepub (0.6.9.2)
       nokogiri (~> 1.6.1)
@@ -69,6 +71,7 @@ GEM
       rubyzip
     mini_portile2 (2.1.0)
     minitest (5.17.0)
+dependabot/bundler/activesupport-7.0.4.1
     multi_json (1.13.1)
     multipart-post (2.0.0)
     nokogiri (1.6.8.1)
